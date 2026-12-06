@@ -1,0 +1,6 @@
+{
+  "name": "Riya — Hindi Voice AI Assistant",
+  "description": "A Jarvis-style mobile voice AI assistant named Riya with a warm female Hindi voice and deep, friendly knowledge.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
